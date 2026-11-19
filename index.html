@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scan-and-Loan Bundle Kiosk — Koha</title>
+  <meta name="description" content="Self-service scan-and-loan kiosk for Koha. Scan a stack of items, get one barcode, check them all out at the self-check machine." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="assets/logo.svg" />
+</head>
+<body class="lang-fi">
+  <header class="site">
+    <div class="container">
+      <div class="brand"><img src="assets/logo.svg" alt="" width="28" height="28" style="vertical-align:middle;margin-right:0.5rem;" /> Koha Bundle Kiosk</div>
+      <button id="lang-toggle" class="lang" type="button">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>
+          <span data-lang="fi">Lainaa pino kirjoja yhdellä viivakoodilla</span>
+          <span data-lang="en">Check out a stack of items with one barcode</span>
+        </h1>
+        <p>
+          <span data-lang="fi">Asiakas skannaa pöydän pinon, saa yhden tilapäisen viivakoodin ja lainaa kaikki kerralla itsepalvelukoneella tai tiskillä. Jokaiselle niteelle oma eräpäivä.</span>
+          <span data-lang="en">A patron scans a stack of items, receives one temporary barcode, and checks them all out at the self-check machine or the desk — each item with its own due date.</span>
+        </p>
+        <a class="cta" href="#contact">
+          <span data-lang="fi">Pyydä demo</span>
+          <span data-lang="en">Request a demo</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2><span data-lang="fi">Näin se toimii</span><span data-lang="en">How it works</span></h2>
+        <div class="steps">
+          <div class="step"><span class="num">1</span><div><strong><span data-lang="fi">Valitse kirjasto</span><span data-lang="en">Pick your library</span></strong><div class="meta"><span data-lang="fi">Kymmenen Koha-instanssia yhdessä palvelussa.</span><span data-lang="en">Ten Koha instances in one service.</span></div></div></div>
+          <div class="step"><span class="num">2</span><div><strong><span data-lang="fi">Kirjaudu</span><span data-lang="en">Sign in</span></strong><div class="meta"><span data-lang="fi">Kirjastokortti ja PIN.</span><span data-lang="en">Library card and PIN.</span></div></div></div>
+          <div class="step"><span class="num">3</span><div><strong><span data-lang="fi">Skannaa niteet</span><span data-lang="en">Scan your items</span></strong><div class="meta"><span data-lang="fi">Jokainen nide tarkistetaan ennen lisäämistä.</span><span data-lang="en">Each item is validated before it is added.</span></div></div></div>
+          <div class="step"><span class="num">4</span><div><strong><span data-lang="fi">Saa yksi viivakoodi</span><span data-lang="en">Get one barcode</span></strong><div class="meta"><span data-lang="fi">Skannaa se itsepalvelukoneella tai tiskillä — kaikki lainataan.</span><span data-lang="en">Scan it at the self-check machine or the desk — all items are checked out.</span></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background:#fff;">
+      <div class="container">
+        <h2><span data-lang="fi">Ominaisuudet</span><span data-lang="en">Features</span></h2>
+        <div class="grid">
+          <div class="card feature"><h3><span data-lang="fi">Skannausaikainen tarkistus</span><span data-lang="en">Scan-time validation</span></h3><p><span data-lang="fi">Jokainen nide tarkistetaan Kohan sääntöjen mukaan ennen lisäämistä. Ei yllätyksiä tiskillä.</span><span data-lang="en">Every item is checked against Koha circulation rules before it enters the bundle. No surprises at the desk.</span></p></div>
+          <div class="card feature"><h3><span data-lang="fi">Yksittäiset lainat</span><span data-lang="en">Per-item loans</span></h3><p><span data-lang="fi">Jokaiselle niteelle oma laina ja oma eräpäivä. Ei yhteislainaa.</span><span data-lang="en">Each item becomes its own loan with its own due date. No bundled host loan.</span></p></div>
+          <div class="card feature"><h3><span data-lang="fi">Toimii SIP:ssä ja tiskillä</span><span data-lang="en">Works at SIP and the desk</span></h3><p><span data-lang="fi">Sama koodipolku molemmissa. Ei erillisiä laitteita.</span><span data-lang="en">The same code path for self-check machines and the staff desk.</span></p></div>
+          <div class="card feature"><h3><span data-lang="fi">Useita kirjastoja</span><span data-lang="en">Multi-library</span></h3><p><span data-lang="fi">Yksi palvelu kymmenelle Koha-instanssille. Käyttäjä valitsee kirjastonsa.</span><span data-lang="en">One service for ten Koha instances. The patron picks their library.</span></p></div>
+          <div class="card feature"><h3><span data-lang="fi">Ei ydinpäivityksiä</span><span data-lang="en">No core patches</span></h3><p><span data-lang="fi">Pelkkä plugin. Päivitykset ovat yksinkertaisia.</span><span data-lang="en">Plugin-only. Upgrades are simple.</span></p></div>
+          <div class="card feature"><h3><span data-lang="fi">Raportointi</span><span data-lang="en">Reporting</span></h3><p><span data-lang="fi">Käyttötilastot per kirjasto ja kuukausi. Laskutusvalmis.</span><span data-lang="en">Usage statistics per library and month. Billing-ready.</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2><span data-lang="fi">Vaatimukset</span><span data-lang="en">Requirements</span></h2>
+        <ul>
+          <li>Koha 26.05 or newer</li>
+          <li><span data-lang="fi">koha-plugin-borrowersstatus (KPBS) asennettuna ja käytössä</span><span data-lang="en">koha-plugin-borrowersstatus (KPBS) installed and enabled</span></li>
+          <li><span data-lang="fi">Plugin-järjestelmä käytössä</span><span data-lang="en">Koha plugin system enabled</span></li>
+          <li><span data-lang="fi">Yöllinen cron (plugins_nightly.pl)</span><span data-lang="en">Nightly cron (plugins_nightly.pl)</span></li>
+          <li><span data-lang="fi">Palvelukäyttäjä ja OAuth2-asiakas per instanssi</span><span data-lang="en">Service patron and OAuth2 client per instance</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" style="background:#fff;">
+      <div class="container">
+        <h2><span data-lang="fi">Hinnoittelu</span><span data-lang="en">Pricing</span></h2>
+        <div class="grid">
+          <div class="card price"><h3><span data-lang="fi">Kokeilu</span><span data-lang="en">Trial</span></h3><div class="amount">30 <span data-lang="fi">pv</span><span data-lang="en">days</span></div><p><span data-lang="fi">Tai 100 lainausta.</span><span data-lang="en">Or 100 checkouts.</span></p></div>
+          <div class="card price"><h3><span data-lang="fi">Peruskirjasto</span><span data-lang="en">Standard</span></h3><div class="amount">€X<span data-lang="fi">/kk</span><span data-lang="en">/mo</span></div><p><span data-lang="fi">500 lainausta kuussa sisältyy.</span><span data-lang="en">500 checkouts/month included.</span></p></div>
+          <div class="card price"><h3><span data-lang="fi">Suuri kirjasto</span><span data-lang="en">Large</span></h3><div class="amount">€Y<span data-lang="fi">/kk</span><span data-lang="en">/mo</span></div><p><span data-lang="fi">Räätälöity volyymi ja SLA.</span><span data-lang="en">Custom volume and SLA.</span></p></div>
+        </div>
+        <p class="meta" style="text-align:center;margin-top:1rem;"><span data-lang="fi">Hinnat ovat esimerkkejä — lopullinen tarjous räätälöidään.</span><span data-lang="en">Prices are examples — final quote is tailored.</span></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>FAQ</h2>
+        <div class="faq">
+          <details><summary><span data-lang="fi">Mitä tapahtuu, jos nide ei ole lainattavissa?</span><span data-lang="en">What if an item cannot be loaned?</span></summary><p><span data-lang="fi">Nide hylätään jo skannausvaiheessa ja se ei päädy nippuun. Käyttäjä näkee syyn.</span><span data-lang="en">The item is rejected during scanning and never enters the bundle. The user sees the reason.</span></p></details>
+          <details><summary><span data-lang="fi">Toimiiko viivakoodi toisessa kirjastossa?</span><span data-lang="en">Does the barcode work at another library?</span></summary><p><span data-lang="fi">Ei. Nippu kuuluu luovalle instanssille. Toisen kirjaston itsepalvelukone ilmoittaa tuntemattomaksi.</span><span data-lang="en">No. The bundle belongs to the creating instance. Another library's self-check machine reports an unknown barcode.</span></p></details>
+          <details><summary><span data-lang="fi">Näkyykö kuitti kaikki niteet?</span><span data-lang="en">Does the receipt show all items?</span></summary><p><span data-lang="fi">Itsepalvelukone näyttää vain ensimmäisen niteen (SIP-rajoitus). Kioskin näytöllä näkyy kaikki eräpäivineen.</span><span data-lang="en">The self-check machine shows only the first item (SIP limitation). The kiosk screen shows all items with due dates.</span></p></details>
+          <details><summary><span data-lang="fi">Tarvitaanko tulostinta?</span><span data-lang="en">Is a printer required?</span></summary><p><span data-lang="fi">Ei. Käyttäjä voi tulostaa selaimen tulostustoiminnolla.</span><span data-lang="en">No. The user can print via the browser's print dialog.</span></p></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section" style="background:#fff;">
+      <div class="container">
+        <h2><span data-lang="fi">Ota yhteyttä / Pyydä demo</span><span data-lang="en">Contact / Request a demo</span></h2>
+        <form class="card" onsubmit="event.preventDefault(); alert('Thank you!');">
+          <label><span data-lang="fi">Nimi</span><span data-lang="en">Name</span><br /><input type="text" required /></label>
+          <label><span data-lang="fi">Sähköposti</span><span data-lang="en">Email</span><br /><input type="email" required /></label>
+          <label><span data-lang="fi">Kirjasto</span><span data-lang="en">Library</span><br /><input type="text" /></label>
+          <label><span data-lang="fi">Viesti</span><span data-lang="en">Message</span><br /><textarea rows="4"></textarea></label>
+          <button type="submit" class="cta" style="border:none;cursor:pointer;">
+            <span data-lang="fi">Lähetä</span><span data-lang="en">Send</span>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="container">
+      <p>© Koha-Suomi · <a href="https://github.com/KohaSuomi">GitHub</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
