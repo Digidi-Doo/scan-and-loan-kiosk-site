@@ -381,6 +381,11 @@ h1 .hl {
 
 /* ---------------- pricing ---------------- */
 
+.grid.plans {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.85rem;
+}
+
 .plan {
   display: flex;
   flex-direction: column;

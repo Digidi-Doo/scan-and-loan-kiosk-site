@@ -6,7 +6,7 @@
   <title>Nippulaina — Koha</title>
   <meta name="description" content="Nippulaina: self-service bundle checkout for Koha. Scan a stack of items, get one barcode, check them all out at the self-check machine." />
   <meta name="theme-color" content="#00695c" />
-  <link rel="stylesheet" href="style.css?v=9" />
+  <link rel="stylesheet" href="style.css?v=10" />
   <link rel="icon" href="assets/logo.svg" />
 </head>
 <body class="lang-fi">
@@ -40,6 +40,10 @@
             <a class="btn btn-primary" href="#contact">
               <span data-lang="fi">Pyydä demo</span>
               <span data-lang="en">Request a demo</span>
+            </a>
+            <a class="btn btn-ghost" href="https://nippulaina-app.digidi-doo.fi/demo" target="_blank" rel="noopener">
+              <span data-lang="fi">Kokeile demoa</span>
+              <span data-lang="en">Try live demo</span>
             </a>
             <a class="btn btn-ghost" href="#how">
               <span data-lang="fi">Näin se toimii</span>
@@ -140,46 +144,17 @@
         <div class="section-head section-head--center">
           <h2><span data-lang="fi">Hinnoittelu</span> <span data-lang="en">Pricing</span></h2>
           <p>
-            <span data-lang="fi">Perusmaksu koon mukaan + käyttö lainausta kohden. Lasku kasvaa käytön mukana.</span>
-            <span data-lang="en">Maintenance fee by size + usage per checkout. Your bill grows with usage.</span>
+            <span data-lang="fi">Perusmaksu koon mukaan, sisältää lainauskiintiön. Ei erillistä käyttömaksua.</span>
+            <span data-lang="en">Maintenance fee by size, includes a checkout allowance. No separate usage fee.</span>
           </p>
         </div>
-
-        <div class="steps pricing-steps">
-          <div class="step">
-            <span class="num">1</span>
-            <div>
-              <strong><span data-lang="fi">Perusmaksu</span> <span data-lang="en">Base fee</span></strong>
-              <div class="meta"><span data-lang="fi">Kirjaston koon mukaan. Ei instanssikohtaista seurantaa.</span> <span data-lang="en">By library size. No instance-level tracking.</span></div>
-            </div>
-          </div>
-          <div class="step">
-            <span class="num">2</span>
-            <div>
-              <strong><span data-lang="fi">Käyttömaksu</span> <span data-lang="en">Usage fee</span></strong>
-              <div class="meta"><span data-lang="fi">€0,20 per lainaus — sama kaikille. Lasku kasvaa käytön mukana.</span> <span data-lang="en">€0,20 per checkout — same for everyone. Your bill grows with usage.</span></div>
-            </div>
-          </div>
-          <div class="step">
-            <span class="num">3</span>
-            <div>
-              <strong><span data-lang="fi">Ei muita kuluja</span> <span data-lang="en">No other costs</span></strong>
-              <div class="meta"><span data-lang="fi">Ei erillistä tukea, ei ydinpäivityksiä.</span> <span data-lang="en">No separate support, no core patches.</span></div>
-            </div>
-          </div>
-        </div>
-
-        <p class="usage-note">
-          <span data-lang="fi">Käyttömaksu: <strong>€0,20 / lainaus</strong> — sama kaikille kirjastoille.</span>
-          <span data-lang="en">Usage fee: <strong>€0,20 / checkout</strong> — same for every library.</span>
-        </p>
 
         <div class="grid plans">
           <div class="card plan">
             <h3><span data-lang="fi">Perus</span> <span data-lang="en">Basic</span></h3>
             <p class="tagline"><span data-lang="fi">Pieni kirjasto</span> <span data-lang="en">Small library</span></p>
-            <div class="amount">€10 <small><span data-lang="fi">/kk</span> <span data-lang="en">/mo</span></small></div>
-            <p class="plan-note"><span data-lang="fi">Perusmaksu koon mukaan</span> <span data-lang="en">Maintenance fee by size</span></p>
+            <div class="amount">€20 <small><span data-lang="fi">/kk</span> <span data-lang="en">/mo</span></small></div>
+            <p class="plan-note"><span data-lang="fi">€240 /v · sisältää 1 000 lainausta/kk</span> <span data-lang="en">€240 /yr · includes 1,000 checkouts/mo</span></p>
             <a class="btn btn-ghost" href="mailto:johanna.raisa@nopeatverkkosivut.fi?subject=Nippulaina%20%E2%80%94%20Basic">
               <span data-lang="fi">Pyydä tarjous</span> <span data-lang="en">Request a quote</span>
             </a>
@@ -189,8 +164,8 @@
             <span class="badge"><span data-lang="fi">Suosituin</span> <span data-lang="en">Most popular</span></span>
             <h3><span data-lang="fi">Keskitaso</span> <span data-lang="en">Intermediate</span></h3>
             <p class="tagline"><span data-lang="fi">Keskikokoinen kirjasto</span> <span data-lang="en">Medium library</span></p>
-            <div class="amount">€30 <small><span data-lang="fi">/kk</span> <span data-lang="en">/mo</span></small></div>
-            <p class="plan-note"><span data-lang="fi">Perusmaksu koon mukaan</span> <span data-lang="en">Maintenance fee by size</span></p>
+            <div class="amount">€60 <small><span data-lang="fi">/kk</span> <span data-lang="en">/mo</span></small></div>
+            <p class="plan-note"><span data-lang="fi">€720 /v · sisältää 3 000 lainausta/kk</span> <span data-lang="en">€720 /yr · includes 3,000 checkouts/mo</span></p>
             <a class="btn btn-primary" href="mailto:johanna.raisa@nopeatverkkosivut.fi?subject=Nippulaina%20%E2%80%94%20Intermediate">
               <span data-lang="fi">Pyydä tarjous</span> <span data-lang="en">Request a quote</span>
             </a>
@@ -199,15 +174,25 @@
           <div class="card plan">
             <h3><span data-lang="fi">Edistynyt</span> <span data-lang="en">Advanced</span></h3>
             <p class="tagline"><span data-lang="fi">Suuri kirjasto</span> <span data-lang="en">Large library</span></p>
-            <div class="amount">€50 <small><span data-lang="fi">/kk</span> <span data-lang="en">/mo</span></small></div>
-            <p class="plan-note"><span data-lang="fi">Perusmaksu koon mukaan</span> <span data-lang="en">Maintenance fee by size</span></p>
+            <div class="amount">€120 <small><span data-lang="fi">/kk</span> <span data-lang="en">/mo</span></small></div>
+            <p class="plan-note"><span data-lang="fi">€1 440 /v · sisältää 5 000 lainausta/kk</span> <span data-lang="en">€1,440 /yr · includes 5,000 checkouts/mo</span></p>
             <a class="btn btn-ghost" href="mailto:johanna.raisa@nopeatverkkosivut.fi?subject=Nippulaina%20%E2%80%94%20Advanced">
+              <span data-lang="fi">Pyydä tarjous</span> <span data-lang="en">Request a quote</span>
+            </a>
+          </div>
+
+          <div class="card plan">
+            <h3><span data-lang="fi">Mukautettu</span> <span data-lang="en">Custom</span></h3>
+            <p class="tagline"><span data-lang="fi">Suurempi volyymi</span> <span data-lang="en">Larger volume</span></p>
+            <div class="amount" style="font-size:1.5rem"><span data-lang="fi">Sopimuksen mukaan</span> <span data-lang="en">On demand</span></div>
+            <p class="plan-note"><span data-lang="fi">Ylitykset ja räätälöidyt volyymit</span> <span data-lang="en">Overages and tailored volumes</span></p>
+            <a class="btn btn-ghost" href="mailto:johanna.raisa@nopeatverkkosivut.fi?subject=Nippulaina%20%E2%80%94%20Custom">
               <span data-lang="fi">Pyydä tarjous</span> <span data-lang="en">Request a quote</span>
             </a>
           </div>
         </div>
 
-        <p class="note"><span data-lang="fi">Hinnat ovat esimerkkejä — lopullinen tarjous räätälöidään. Laskutus kuukausittain tai vuosittain. Kokeilu 30 päivää tai 100 lainausta.</span> <span data-lang="en">Prices are examples — final quote is tailored. Billed monthly or annually. Trial: 30 days or 100 checkouts.</span></p>
+        <p class="note"><span data-lang="fi">Laskutus kuukausittain tai vuosittain (vuosimaksu = 12 × kuukausimaksu). Jokainen suunnitelma sisältää kuukausittaisen lainauskiintiön; suuremmat volyymit mukautetulla suunnitelmalla. Kokeilu 30 päivää tai 100 lainausta.</span> <span data-lang="en">Billed monthly or annually (annual = 12 × monthly). Every plan includes a monthly checkout allowance; larger volumes via a custom plan. Trial: 30 days or 100 checkouts.</span></p>
       </div>
     </section>
 
